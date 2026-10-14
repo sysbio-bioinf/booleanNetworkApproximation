@@ -1,0 +1,15 @@
+targets, factors
+ProX, Glu & !CellDens
+Meta, (XylSh | m_xyl | x3MBz) & (Upper | XylSh | x3MBz) & (XylS | XylSh) & (RpoD | RpoH | RpoS) & !Crc
+XylS, RpoD
+Meta2, (XylSh | m_xyl | x3MBz) & (XylS | XylSh) & (Upper | XylSh | x3MBz) & (RpoD | RpoH | RpoS) & !ProX & !Crc
+XylSh, m_xyl & HU & XylR & RpoN & !PtsN & !Crc
+PprA, Cold
+XylR, RpoD & !ProX & !Crc
+RpoS, CellDens
+Crc, CAA & !CellDens
+RpoH, Heat
+IHF, CellDens
+PtsN, Glu & !CellDens
+TurA, Cold
+Upper, m_xyl & IHF & XylR & RpoN & !Crc & !PtsN & !TurA & !PprA

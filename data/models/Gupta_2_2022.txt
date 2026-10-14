@@ -1,0 +1,40 @@
+targets, factors
+Transfected_miRNA, Transfected_miRNA
+miR_16, ATM & Transfected_miRNA
+miR_34a, ATM & Transfected_miRNA
+miR_449a, (E2F1 | DDR_Activation) & Transfected_miRNA
+HIV1_Nef, !(miR_16 | Transfected_miRNA | DDR_Activation)
+PACS1, !(miR_34a | miR_449a | DDR_Activation) & HIV1_Nef
+HVPE6, !DDR_Activation
+DDR_Activation, Transfected_miRNA & !(Wip1 & BMI1)
+ATM, DDR_Activation & !Wip1
+MAPK, (ATM | DDR_Activation) & !ULK1
+AMPK, (ATM | DDR_Activation) & !ULK1
+AKT, !(DDR_Activation | PTEN) | mTORC2 | BMI1
+p53_A, !Sirt1 & !p53_K & (ATM | !p53_INP1 | (MAPK & AMPK & !Wip1 & !Mdm2 & !HVPE6))
+p53_K, !p53_A & (!Sirt1 | !Wip1) & ATM & !Mdm2 & !HVPE6
+p53_INP1, p53_A | p53_K
+Sirt1, E2F1 & !miR_34a & !miR_449a
+Mdm2, (!Wip1 | p53_A) & !ATM & AKT
+Myc, (E2F1 | MAPK) & !RB & !p21 & !miR_34a & !miR_449a
+p21, p53_A | (!Myc & !Caspase3 & !BMI1 & !AKT)
+DRAM1, p53_K
+PUMA, p53_K
+Wip1, p53_A & !miR_16
+BMI1, !miR_16 & (E2F1 | Myc)
+mTORC2, (!miR_34a & !miR_16) |  AKT | !(DRAM1 |  mTORC1 |  Sirt1 | AMPK | MAPK)
+mTORC1, AKT & !(ULK1 & DRAM1 & miR_16 | AMPK | MAPK)
+E2F1, (!RB & ((Cdc25A & ATM) | !Sirt1 | !miR_34a | !miR_449a)) | Myc
+RB, (!CDK46_CycD & !CDK2_CycE) | !HVPE6
+CDK46_CycD, Cdc25A & !miR_16 & !p21 & !miR_34a & !miR_449a
+CDK2_CycE, Cdc25A & E2F1 & !miR_16 & !p21 & !miR_34a & !miR_449a
+Cdc25A, !ATM & !miR_16 & !miR_34a & !miR_449a
+Caspase3, BAX | (!p21 & !BCL2)
+BAX, !BCL2 & DRAM1 & !Wip1
+BCL2, !PUMA & !DRAM1 & !MAPK & !(miR_449a | miR_34a | miR_16)
+ULK1, (DRAM1 | MAPK | AMPK) & !mTORC2 & !mTORC1
+Beclin1, ATM & !BCL2 & ULK1
+Proliferation, E2F1
+Autophagy, ULK1
+Apoptosis, (Caspase3 | DRAM1) & !ULK1
+Senescence, p21 | p53_A

@@ -1,0 +1,19 @@
+targets, factors
+Cln3, !Yhp1
+SMBF, !Clb2 & (Cln2 | Cln3 | SMBF)
+Cln2, SMBF
+Clb5, !Cdc20 & SMBF
+Yhp1, SMBF
+Clb2, !CKI & (!Cdc20 | !Cdh1) & (B | Clb2) & (B | SFF)
+SFF, (!CKI | Clb2) & (!CKI | SFF) & (B | Clb2) & (B | SFF) & (!Cdc20 | !Cdh1 | Clb2) & (!Cdc20 | !Cdh1 | SFF)
+Cdc20, M & Clb2 & SFF
+FEAR, Cdc20
+MEN, FEAR & Clb2
+Cdc14, FEAR & MEN
+Swi5, (Cdc14 | !Clb2) & SFF
+CKI, (Cdc14 | !Cln2) & (Cdc14 | !Clb5) & (Cdc14 | !Clb2) & (!Cln2 | Swi5) & (!Clb5 | Swi5) & (!Clb2 | Swi5) & (CKI | Swi5)
+Cdh1, (Cdc14 | !Cln2) & (Cdc14 | !Clb5) & (Cdc14 | !Clb2)
+S, !CD & (Clb2 | Clb5 | S)
+B, !CD & (B | Clb5 | Cln2)
+M, !CD & (M | S) & (Clb2 | M)
+CD, !CD & M & FEAR & Cdc14

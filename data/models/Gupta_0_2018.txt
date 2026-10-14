@@ -1,0 +1,22 @@
+targets, factors
+IR, IR
+ATM, IR & (!Wip1 | E2F1)
+ATR, IR
+miR_449a, IR
+Sirt1, E2F1 | !miR_449a
+p53_MAIN, (ATM | ATR | (E2F1 & node_14_3_3s)) & !Mdm2
+Mdm2, (!Wip1 | p53_MAIN | RB) & !ATM & !ATR
+p53_Arrest, (p53_MAIN | !p53_INP1) & !p53_Killer & !Sirt1
+p53_Killer, !p53_Arrest & (!Sirt1 | !Wip1) & p53_MAIN
+p53_INP1, p53_Arrest | p53_Killer
+Wip1, p53_Arrest
+p21, (p53_Arrest | p53_Killer) & !c_Myc
+node_14_3_3s, p53_Arrest | p53_Killer
+c_Myc, (E2F1 | !RB) & !miR_449a
+E2F1, (!RB & ((ATM & ATR & !miR_449a) | !Sirt1)) | c_Myc | Cdc25ABC
+RB, !Mdm2 & !Cdc25ABC & !Sirt1
+Cdc25ABC, (!miR_449a | c_Myc) & !ATM & !ATR & !node_14_3_3s
+Cdc2_CycB, Cdc25ABC | (!p21 & !node_14_3_3s)
+Proliferation, !p53_MAIN & (Cdc2_CycB | E2F1)
+G2_M_Arrest, p21 | node_14_3_3s
+G2_M_Apoptosis, p53_Killer

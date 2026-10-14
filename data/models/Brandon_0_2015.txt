@@ -1,0 +1,23 @@
+targets, factors
+hapX_2, !SreA
+sreA_2, !HapX
+HapX, hapX_2 & !LIP
+SreA, sreA_2 & LIP
+RIA, !SreA
+EstB, !SreA
+MirB, HapX & !SreA
+SidA, HapX & !SreA
+TAFC, SidA
+ICP, !HapX & (FCposFe | VAC)
+LIP, (Iron | TAFC) & (RIA | TAFC) & (Iron | MirB) & (MirB | RIA) & (EstB | Iron) & (EstB | RIA)
+CccA, !HapX
+FCnegFe, SidA
+FCposFe, LIP & FCnegFe
+VAC, LIP & CccA
+ROS, (LIP | ROS | Superoxide) & (LIP | !SOD3 | Superoxide | !ThP) & (!Cat1_2 | LIP | !SOD3 | Superoxide) & (!Cat1_2 | LIP | !SOD3 | !ThP)
+Yap1, ROS
+SOD3, Yap1
+Cat1_2, Yap1 & !HapX
+ThP, Yap1
+Iron, Iron
+Superoxide, Superoxide

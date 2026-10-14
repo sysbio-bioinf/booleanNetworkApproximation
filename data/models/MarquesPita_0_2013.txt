@@ -1,0 +1,18 @@
+targets, factors
+nWG, nWG
+nhh, nhh
+SLP, SLP
+wg_2, (CIA | wg_2) & (CIA | SLP) & (SLP | wg_2) & !CIR
+WG, wg_2
+en_2, nWG & !SLP
+EN, en_2
+hh_2, EN & !CIR
+HH, hh_2
+ptc_2, CIA & !EN & !CIR
+PTC, (PTC | ptc_2) & (!nhh | ptc_2)
+PH, PTC & nhh
+SMO, !PTC | nhh
+ci_2, !EN
+CI, ci_2
+CIA, CI & (!PTC | nhh)
+CIR, CI & PTC & !nhh

@@ -1,0 +1,27 @@
+targets, factors
+DNA_damage, DNA_damage
+ATM, DNA_damage & (E2F1| !Wip1 | !HDAC1)
+HDAC1, (!miR_34a & !Sirt1) | !DNA_damage
+miR_34a, ATM
+p38_MAPK, ATM & !Wip1
+Sirt1, E2F1 & !(HDAC1 & miR_34a)
+p53, ATM | (!Mdm2 & p38_MAPK)
+Mdm2, (!Wip1 | p53) & !ATM
+p53_A, !Sirt1 & !p53_K & (p53 | !p53_INP1)
+p53_K, !p53_A & (!Sirt1 | !Wip1) & p53
+p53_INP1, p53_A | p53_K
+Wip1, p53_A
+p21, p53_A | ((!HDAC1 | !c_Myc) & !Caspase3 & p38_MAPK)
+c_Myc, (E2F1 | !miR_34a | p38_MAPK) & !RB & !p21
+E2F1, (!RB & ((Cdc25A & ATM) | !Sirt1 | !miR_34a)) | c_Myc
+RB, !CDK46_CycD & !CDK2_CycE
+Cdc25A, (!ATM & !miR_34a) | !p38_MAPK
+CDK46_CycD, Cdc25A & !miR_34a & !p21
+CDK2_CycE, Cdc25A & E2F1 & !miR_34a & !p21
+PUMA, p53_K
+BCL2, !PUMA & !miR_34a
+BAX, !BCL2 & p53_K
+Caspase3, !(BCL2 & p21) & BAX
+Proliferation, E2F1 & !p53
+SIPS, p21 & !E2F1
+Apoptosis, Caspase3

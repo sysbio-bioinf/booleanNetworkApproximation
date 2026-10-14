@@ -1,0 +1,24 @@
+targets, factors
+DNA_damage, DNA_damage
+TGFbeta, TGFbeta
+GADD45beta, TGFbeta
+ATM_ATR, DNA_damage
+CHEK1_CHEK2, ATM_ATR
+p53, !Mdm2 & (p38_MAPK | CHEK1_CHEK2)
+SMAD2_3, TGFbeta
+PTEN, SMAD2_3
+p15INK4b, SMAD2_3
+p14ARF, E2F1 | p38_MAPK
+PI3K_AKT, TGFbeta & !PTEN
+BCL2, PI3K_AKT
+Mdm2, p53 & !p14ARF
+p38_MAPK, GADD45beta & ATM_ATR
+p16INK4a, p38_MAPK
+p21, (p53 | SMAD2_3) & !PI3K_AKT
+pRB, !CdkCyclin
+E2F1, !pRB & !p53
+CdkCyclin, Cdc25ABC & !p21 & !p16INK4a & !p15INK4b
+Cdc25ABC, CHEK1_CHEK2 & !p38_MAPK
+Cycle_Arrest, !CdkCyclin | !E2F1
+Proliferation, CdkCyclin & E2F1
+Apoptosis, p53 & !BCL2

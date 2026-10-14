@@ -1,0 +1,55 @@
+targets, factors
+FasT, NFKB & !Apoptosis
+DISC, FasT & (Ceramide | !FLIP | IL2) & (Ceramide | Fas) & !Apoptosis
+LCK, (CD45 | IL2RB | TCR) & (CD45 | !ZAP70) & !Apoptosis
+GAP, (PDGFR | RAS) & (GAP | RAS) & !Apoptosis & !IL15 & !IL2
+S1P, SPHK1 & !Ceramide & !Apoptosis
+Apoptosis, Apoptosis | Caspase
+SPHK1, PDGFR & !Apoptosis
+PDGFR, (PDGF | S1P) & !Apoptosis
+Proliferation, STAT3 & !Apoptosis & !P27
+IL2RB, IL2RBT & (IL15 | IL2) & !Apoptosis
+RAS, (GRB2 | PLCG1) & !GAP & !Apoptosis
+SOCS, JAK & !Apoptosis & !IL15 & !IL2
+Ceramide, Fas & !Apoptosis & !S1P
+BclxL, (NFKB | STAT3) & !Apoptosis & !GZMB & !DISC & !BID
+IFNGT, (NFAT | STAT3 | TBET) & !Apoptosis
+RANTES, NFKB & !Apoptosis
+IL2RBT, ERK & TBET & !Apoptosis
+PLCG1, (GRB2 | PDGFR) & !Apoptosis
+GZMB, (CREB | TBET) & (IFNG | TBET) & !Apoptosis
+sFas, FasT & S1P & !Apoptosis
+IAP, NFKB & !BID & !Apoptosis
+IL2RAT, IL2 & (NFKB | STAT3) & !Apoptosis
+Cytoskeleton_signaling, FYN & !Apoptosis
+JAK, (IFNG | IL2RA | IL2RB | RANTES) & !CD45 & !Apoptosis & !SOCS
+SMAD, GPCR & !Apoptosis
+FasL, (ERK | NFAT | NFKB | STAT3) & !Apoptosis
+FYN, (IL2RB | TCR) & !Apoptosis
+Caspase, (DISC | GZMB | TRADD) & (BID | DISC) & (DISC | !IAP) & !Apoptosis
+GPCR, S1P & !Apoptosis
+GRB2, (IL2RB | ZAP70) & !Apoptosis
+CREB, ERK & IFNG & !Apoptosis
+MEK, RAS & !Apoptosis
+P27, STAT3 & !Apoptosis
+IFNG, (IL15 | IL2 | Stimuli) & IFNGT & !Apoptosis & !SMAD & !P2
+ZAP70, LCK & !Apoptosis & !FYN
+NFKB, (FLIP | PI3K | TPL2) & (PI3K | TPL2 | TRADD) & (IAP | PI3K | TPL2) & !Apoptosis
+FLIP, (CREB | NFKB) & (IFNG | NFKB) & !Apoptosis & !DISC
+IL2RA, IL2 & IL2RAT & !IL2RA & !Apoptosis
+STAT3, JAK & !Apoptosis
+TNF, NFKB & !Apoptosis
+Fas, FasT & FasL & !sFas & !Apoptosis
+TPL2, (PI3K | TAX) & (TAX | TNF) & !Apoptosis
+PI3K, (PDGFR | RAS) & !Apoptosis
+P2, (IFNG | P2) & !Apoptosis & !Stimuli2
+TRADD, TNF & !Apoptosis & !IAP & !A20
+BID, (Caspase | GZMB) & !MCL1 & !BclxL & !Apoptosis
+MCL1, IL2RB & NFKB & STAT3 & PI3K & !DISC & !Apoptosis
+ERK, MEK & PI3K & !Apoptosis
+NFAT, PI3K & !Apoptosis
+IL2, (NFAT | NFKB | STAT3) & !TBET & !Apoptosis
+TBET, (JAK | TBET) & !Apoptosis
+A20, NFKB & !Apoptosis
+CTLA4, TCR & !Apoptosis
+TCR, Stimuli & !CTLA4 & !Apoptosis

@@ -1,0 +1,29 @@
+targets, factors
+Damage, Damage
+ATM, Damage & (!WIP1 | !Cdc25c | E2F)
+AMPK_MAPK, ATM & !WIP1
+MDM2, (!WIP1 | TP53) & !ATM & !miR_221 & !PTEN & AKT1
+p53_INP1, TP53 | TP53
+CDKN1A, TP53 | (!MYC & !AKT1 & !CASP3 & AMPK_MAPK)
+WIP1, TP53 
+RB, !(CCNB1 & Cdc25c)
+MYC, (E2F | AMPK_MAPK | AKT1) & !RB & !CDKN1A
+WWP1, MYC
+hTERT, (AKT1 | MYC) & !TP53 & !PTEN
+E2F, (!RB & ((Cdc25c & ATM) | !SIRT1 | !PTEN)) | MYC
+Cdc25c, (!ATM | !AMPK_MAPK) & !Wee1 & !PTEN
+SIRT1, E2F
+CCNB1, Cdc25c & !Wee1 & !PTEN & !CDKN1A
+Wee1, !AKT1
+TUG1, TP53
+miR_221, !TUG1 |  E2F
+PTEN, !miR_221 & (ATM | TP53) & !WWP1
+AKT1, !PTEN  | mTORC2
+mTORC1, AKT1 & !(ULK1_Beclin1 & AMPK_MAPK)
+mTORC2, AKT1 | (!PTEN & (!mTORC1 | !SIRT1 | !hTERT | !AMPK_MAPK))
+ULK1_Beclin1, !mTORC2 & !mTORC1 &  AMPK_MAPK
+BCL2, !BBC3 & E2F & !TP53
+BBC3, TP53 & !miR_221
+BAX, !BCL2 & TP53
+CASP3, !(BCL2 & CDKN1A) & BAX
+TP53, (ATM | (!MDM2 & AMPK_MAPK & !hTERT)) | (!SIRT1 & !TP53 &  (TP53 | !p53_INP1)) | (!TP53 &  (!SIRT1 | !WIP1) & TP53)

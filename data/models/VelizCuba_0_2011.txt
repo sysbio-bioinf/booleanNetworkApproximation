@@ -1,0 +1,11 @@
+targets, factors
+M, C & !R & !Rm
+Rm, (!A | R) & (!Am | R)
+B, M
+L, Le & P & !Ge
+Am, L | Lm
+A, L & B
+C, !Ge
+P, M
+R, !Am & !A
+Lm, (Le | Lem) & (Le | P) & !Ge

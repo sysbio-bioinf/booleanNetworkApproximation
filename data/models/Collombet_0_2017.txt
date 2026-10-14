@@ -1,0 +1,32 @@
+targets, factors
+Runx1, Spi1
+Ebf1, Ebf1_gene
+E2A_gene, Ikzf1 & Spi1
+Egr1, (Pax5_protein_active | Spi1 | Spi1_2) & (!Gfi1 | Pax5_protein_active | Spi1_2)
+Cd19, CD19_gene
+IL7r_activated, IL7 & IL7r
+CD19_gene, Pax5_protein_active & !Cebpa
+Spi1, (Foxo1 | Spi1) & (Ikzf1 | Spi1) & (Ebf1 | Spi1) & (Foxo1 | Runx1) & (Ikzf1 | Runx1) & (Ebf1 | Runx1) & (!Cebpa | !Cebpb | Foxo1 | Gfi1) & (!Cebpa | !Cebpb | Gfi1 | Ikzf1) & (!Cebpa | !Cebpb | Ebf1 | Gfi1) & (!Cebpa | !Cebpb | Gfi1 | !Runx1 | !Spi1) & (!Csf1r_activated | Foxo1 | Gfi1) & (!Csf1r_activated | Gfi1 | Ikzf1) & (!Csf1r_activated | Ebf1 | Gfi1) & (!Csf1r_activated | Gfi1 | !Runx1 | !Spi1)
+Ikzf1, Mef2c | Pax5_protein_active
+Pax5_gene, Ebf1 & (!Cebpa | !Cebpb)
+Cebpa, Cebpa | Cebpa_gene
+Foxo1_gene, E2A_protein_active & (!Cebpa | !Cebpb)
+Spi1_2, Runx1 & Csf1r_activated & Spi1 & (Cebpa | Cebpb)
+Cebpb, Spi1_2 & (Cebpa | Cebpb)
+E2A_protein_active, E2A & !Id2
+Ebf1_gene, E2A_protein_active & Ebf1 & Ets1 & Pax5_protein_active & Foxo1 & (!Cebpa | !Cebpb)
+IL7r, (Ebf1 | Spi1) & (Foxo1 | Spi1) & (Ebf1 | Mef2c) & (Foxo1 | Mef2c) & (!Cebpa | !Cebpb)
+Mac1_gene, Spi1
+Flt3, Spi1 & !Pax5_protein_active & Ikzf1
+Cebpa_gene, Spi1 & Runx1 & !Foxo1
+Gfi1, (Cebpa | Ikzf1 | Pax5_protein_active) & (!Egr1 | Pax5_protein_active)
+Pax5, Pax5_gene
+Foxo1, E2A
+Id2, Cebpb & !Ebf1 & !Gfi1 & Cebpa & Spi1
+E2A, E2A_gene
+Mef2c, Spi1 & (!Cebpa | !Cebpb)
+Csf1r_activated, Csf1r & Csf1
+Csf1r, Spi1 & !Pax5_protein_active
+Mac1, Mac1_gene
+Pax5_protein_active, Pax5 & !Id2
+Ets1, E2A_protein_active

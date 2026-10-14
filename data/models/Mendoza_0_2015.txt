@@ -1,0 +1,68 @@
+targets, factors
+Helios, NFkB
+IL12R, IL12 & !STAT6
+Foxp3, (Foxp3 | SMAD2 | SMAD3) & !STAT3 & !RORgt & !Tbet & !GATA3
+ERK, BCR | Flt3
+NFAT, TCR
+PU1, Irf4
+EOMES, (IL27R | Tbet) & Runx3
+STAT3, IL10R | IL21R | IL23R | JAK3
+Ebf1, Runx1 & !Runx3
+AKT, TNFR2
+IL21R, IL21
+TNFa, RORgt
+Gfi1, Ikaros
+SMAD3, TGFbR & !AKT
+IL4, GATA3 & !STAT1
+JAK1, IFNgR
+IL27R, IL27
+IFNg, (EOMES | IRAK | STAT4 | Tbet) & !STAT3
+IL23R, IL23
+Notch1, Dll1
+Irf4, (Blimp1 | NFkB) & !Flt3 & Ebf1
+GATA3, (GATA3 | STAT6 | TCF1) & !Runx1 & !RORgt & !Foxp3 & !Tbet & !HEB
+HEB, Notch1
+IFNbR, IFNb
+IL10R, IL10
+Gzmb, EOMES
+RORgt, (RORgt | SMAD2) & (RORgt | STAT3) & (!Foxp3 | SMAD2) & (!Foxp3 | STAT3) & (SMAD2 | !Tbet) & (STAT3 | !Tbet) & (!GATA3 | SMAD2) & (!GATA3 | STAT3)
+FR4, Foxp3 & B9
+Bcl2, FR4 | STAT5
+IFNgR, IFNg
+IRAK, IL18R
+Runx3, CD8 & (!CD4 | STAT5) & (STAT5 | !ThPOK)
+Blimp1, Irf4 & !Bcl6 & !Bach2 & !Pax5
+IL6, RORgt
+TCF1, Notch1
+Bcl6, IL21R & Ebf1 & !Irf4 & !Blimp1
+Runx1, Runx1 & !TCR & !Runx3 & !ThPOK & !Notch1
+IL17, RORgt
+STAT5, (IL2R | JAK3) & !SOCS1
+CD8, (CD8 | Notch1 | Runx3) & !TCR & !ThPOK & !Ebf1
+IL18R, IL18 & !STAT6
+Pax5, Ebf1 & !Irf4 & !Blimp1 & (!Flt3 | STAT5) & !ThPOK
+Bach2, Bcl6 | Pax5
+STAT6, IL4R
+SMAD2, TGFbR
+Prf1, EOMES
+TGFbR, TGFb
+NFkB, BCR
+IL7R, IL7 & !TCR
+ThPOK, (CD4 | Foxp3 | GATA3 | RORgt | TCR | Tbet | ThPOK) & (CD4 | Foxp3 | GATA3 | RORgt | !Runx3 | TCR | ThPOK) & (!CD8 | Foxp3 | GATA3 | RORgt | TCR | Tbet | ThPOK) & (!CD8 | Foxp3 | GATA3 | RORgt | !Runx3 | TCR | ThPOK)
+STAT4, IL12R & !GATA3
+IL2R, IL2
+IL6R, IL6
+Flt3, (Flt3L | Hoxa9) & !Pax5
+CD4, (CD4 | Notch1 | ThPOK) & !Runx3 & !Ebf1
+IL4R, IL4 & !SOCS1
+STAT1, IFNbR | IL27R | JAK1
+XBP1, Blimp1
+Ikaros, PU1
+TNFR2, TNFa
+JAK3, (IL6R | IL7R) & !Notch1
+CD19, Pax5
+TGFb, Foxp3
+Bcl11b, Notch1 & TCF1
+SOCS1, STAT1 | Tbet
+Tbet, (STAT1 | Tbet) & !RORgt & !Foxp3 & !GATA3
+IL10, GATA3

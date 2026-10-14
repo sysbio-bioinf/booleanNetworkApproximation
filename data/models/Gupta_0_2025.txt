@@ -1,0 +1,33 @@
+targets, factors
+ATM, DNA_damage & (E2F1 | !Wip1)
+p38MAPK, ATM & !Wip1
+miR34c, p53 & !LncRNA_MALAT1 & !Cric_NOTCH1
+Cric_NOTCH1, Myc
+LncRNA_MALAT1, Myc
+Myc, (E2F1 & xCT & p38MAPK & !(RB | p21)) | !miR34c
+xCT, (Myc & !BIM & !ATM) | !p53
+GSH, xCT
+GPX4, GSH
+p53, (ATM & !LncRNA_MALAT1) | (!(Mdm2 | Wip1) & p38MAPK)
+Mdm2, (Wip1 | p53) & !ATM
+p53_A, !Sirt_1 & !p53_K & (p53_1 | !p53_INP1) & !Wip1
+p53_K, !p53_A & (!Sirt_1 | !Wip1) & p53
+Sirt_1, E2F1 & !miR34c
+p53_INP1, p53_A | p53_K
+Wip1, E2F1
+p21, (p53_A & !(Myc | ALOX15)) | !(Caspase3 & p38MAPK)
+SAT1, p53_K
+ALOX15, SAT1 & !GPX4
+Cdc25A, !ATM & !p38MAPK
+CDK46_CycD, (Cdc25 & !p21 & SOX4) | !miR34c
+SOX4, Myc & !miR34c
+RB, CDK46_CycD
+BCL2, E2F1 & !SAT1 & !p53_K & !BIM & !miR34c
+BIM, !BCL2 & p53_K
+BAX, !BCL2 & p53_K & BIM & !Wip1
+E2F1, (!RB & ((Cdc25A & ATM) | !Sirt_1)) | Myc
+Caspase3, !p21 & BAX & BIM & !xCT
+Proliferation, Mdm2
+DrugResistance, LncRNA_MALAT1
+Ferroptosis, ALOX15 & p21 & BAX
+Apoptosis, Caspase3

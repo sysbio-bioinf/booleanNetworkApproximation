@@ -1,0 +1,12 @@
+targets, factors
+Dally, Ttv
+Ci_rep, CK1a & Slmb & Sgg & Pka & Cos & SuFu
+Smo, Gprk2 & (!Ptc | !Tow)
+Targets, Ci_act & !Ci_rep
+Hh, iHog & Dlp & Rasp & Dally & Boi & Lipophorin & Shf & Disp
+SuFu, !Fu
+Dlp, Ttv
+Ci_act, (!Cos | !Sgg | !Slmb | !SuFu) & (!Cos | !Pka | !Slmb | !SuFu) & (!CK1a | !Cos | !Slmb | !SuFu)
+Ptc, !Hh
+Cos, !Fu | !Smo
+Fu, Smo

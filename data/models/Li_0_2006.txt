@@ -1,0 +1,41 @@
+targets, factors
+ROS, Atrboh
+PEPC, !ABA
+PLD, GPA1
+HTPase, !pH & !Ca2_c & !ROS
+Ca2_c, (CIS | CaIM) & !Ca2_ATPase
+ROP10, ERA1
+RAC1, !ABA & !ABI1
+OST1, ABA
+ROP2, PA
+InsP6, InsPK
+SphK, ABA
+Depolar, AnionEM | Ca2_c | !HTPase | KEV | !KOUT
+RCN1, ABA
+Ca2_ATPase, Ca2_c
+NOS, Ca2_c
+GPA1, AGB1 & (!GCR1 | S1P)
+Atrboh, OST1 & pH & ROP2 & !ABI1
+Malate, PEPC & !AnionEM & !ABA
+AnionEM, (Ca2_c | pH) & (!ABI1 | pH) & (!ABI1 | Ca2_c)
+KAP, Depolar & (!Ca2_c | !pH)
+pH, ABA
+CIS, (InsP3 | cGMP) & (InsP3 | cADPR) & (InsP6 | cGMP) & (InsP6 | cADPR)
+InsP3, PLC
+PA, PLD
+ABI1, pH & !PA & !ROS
+CaIM, (!ABH1 | !ERA1 | ROS) & !Depolar
+S1P, SphK
+NIA12, RCN1
+cGMP, GC
+PLC, ABA & Ca2_c
+cADPR, ADPRc
+ADPRc, NO
+Actin, Ca2_c | !RAC1
+AGB1, GPA1
+Closure, (KAP | KOUT) & AnionEM & Actin & !Malate
+InsPK, ABA
+KEV, Ca2_c
+KOUT, (!NO | !ROS | pH) & Depolar
+GC, NO
+NO, NOS & NIA12

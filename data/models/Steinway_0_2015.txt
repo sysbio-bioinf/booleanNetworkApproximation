@@ -1,0 +1,13 @@
+targets, factors
+Akkermansia, Coprobacillus
+Barnesiella, (Lachnospiraceae | Lachnospiraceae_other | Other) & !Clindamycin
+Blautia, Blautia | Coprobacillus | Enterococcus
+Clindamycin, Clindamycin
+Clostridium_difficile, Clostridium_difficile & !Barnesiella
+Coprobacillus, 0
+Enterobacteriaceae, Enterobacteriaceae
+Enterococcus, Blautia | Clostridium_difficile | Enterobacteriaceae | Mollicutes
+Lachnospiraceae, (Lachnospiraceae | Lachnospiraceae_other | Other) & !Clindamycin
+Lachnospiraceae_other, (Lachnospiraceae | Lachnospiraceae_other | Other) & !Clindamycin
+Mollicutes, Mollicutes
+Other, (Lachnospiraceae | Lachnospiraceae_other | Other) & !Clindamycin

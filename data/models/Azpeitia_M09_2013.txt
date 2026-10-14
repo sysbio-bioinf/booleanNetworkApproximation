@@ -1,0 +1,18 @@
+targets, factors
+SHR, SHR & !CYA
+SCR, (JKD | SYS) & (!IAA5 | JKD)
+JKD, (JKD | !PHB) & (!PHB | SYS) & (MGP | !PHB) & (MGP | SYS)
+MGP, (JKD | MYS) & !WOX5
+miRNA165, JKD | SYS | miRNA165
+PHB, !miRNA165 & !CYA & SHR
+Auxin, (Auxin | CLE) & !PHB
+IAA5, !Auxin & !CYA
+WOX5, PYI5 & !CYA & MGP
+CLE, (CLE | !JKD) & SYM
+ACR, CLE
+SYS, SHR & SCR
+CYA, CLE & ACR
+PYI5, !PHB & !IAA5
+SSS, !SCR & !SHR
+SYM, SSS & !MGP
+MYS, SYS & MGP

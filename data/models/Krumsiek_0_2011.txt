@@ -1,0 +1,12 @@
+targets, factors
+GATA2, GATA2 & (!FOG1 | !GATA1) & !PU1
+GATA1, (Fli1 | GATA1 | GATA2) & !PU1
+FOG1, GATA1
+EKLF, GATA1 & !Fli1
+Fli1, GATA1 & !EKLF
+SCL, GATA1 & !PU1
+CEBPa, CEBPa & (!FOG1 | !GATA1 | !SCL)
+PU1, (CEBPa | PU1) & !GATA1 & !GATA2
+cJun, PU1 & !Gfi1
+EgrNab, PU1 & cJun & !Gfi1
+Gfi1, CEBPa & !EgrNab

@@ -1,0 +1,16 @@
+targets, factors
+Bmp2, !canWnt & exogenBMP2II
+canWnt, exogenCanWntII
+Dkk1, (Mesp1 | canWnt) & (Mesp1 | !exogenBMP2II)
+Fgf8, !Mesp1 & (Foxc12 | Tbx1)
+Foxc12, canWnt & exogenCanWntII
+GATAs, Mesp1 | Nkx25 | Tbx5
+IsI1, (Fgf8 | Mesp1 | Tbx1 | canWnt) & (Fgf8 | Mesp1 | Tbx1 | exogenCanWntII)
+Mesp1, canWnt & !exogenBMP2II
+Nkx25, (Bmp2 | IsI1 | Mesp1 | Tbx1 | Tbx5) & (Bmp2 | Dkk1 | IsI1 | Tbx1 | Tbx5) & (GATAs | Mesp1 | Tbx1 | Tbx5) & (Dkk1 | GATAs | Tbx1 | Tbx5)
+Tbx1, Foxc12
+Tbx5, !Tbx1 & !canWnt & (Mesp1 | Nkx25 | Tbx5) & (!Dkk1 | Mesp1 | Tbx5)
+exogenBMP2I, 1
+exogenBMP2II, exogenBMP2I
+exogenCanWntI, exogenCanWntI
+exogenCanWntII, exogenCanWntI

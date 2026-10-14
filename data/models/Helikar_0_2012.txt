@@ -1,0 +1,30 @@
+targets, factors
+STAT1, (IL27 | Jak1) & (Jak1 | NFAT)
+IL23R, STAT3
+Foxp3, (STAT5 | TGFbR) & !GATA3 & (!IL6R | !STAT3) & !IL21R
+IL4, GATA3 & NFAT & !STAT1
+IL12R, (IL12 | STAT4 | TCR | Tbet) & (NFAT | STAT4 | TCR | Tbet) & (!GATA3 | IL12 | Tbet) & (!GATA3 | NFAT | Tbet)
+RORgt, TGFbR & STAT3 & (IL21R | IL6R) & !GATA3 & !Tbet & !Foxp3
+SOCS1, STAT1 | Tbet
+IL2, NFAT & NFkB & !Tbet
+NFAT, TCR & !Foxp3
+IFNgR, (IFNg | IFNg_e) & NFAT
+Tbet, (STAT1 | STAT4 | Tbet) & (!IFNg | STAT1 | STAT4) & (!IL12 | STAT1 | STAT4) & !RORgt & !Foxp3
+STAT3, IL21R | IL23R | IL6R
+IL2R, IL2 & NFAT
+GATA3, (GATA3 | STAT5 | STAT6) & (GATA3 | NFAT | STAT5) & !Tbet & (GATA3 | !RORgt) & (GATA3 | !TGFb) & (!Foxp3 | GATA3)
+IL6R, IL6 | IL6_e
+IL17, (RORgt | STAT3) & (IL17 | RORgt) & (IL23R | RORgt) & (RORgt | !STAT5) & !STAT1
+TGFbR, TGFb & NFAT
+IL4R, (IL4 | IL4_e) & (IL4_e | !SOCS1)
+IRAK, IL18R
+IFNg, (NFkB | Tbet) & (NFkB | !STAT3)
+IL21, STAT3 & NFAT
+STAT5, IL2R
+NFkB, IRAK & !Foxp3
+IL18R, IL18 & IL12 & !STAT6
+STAT4, IL12R & IL12 & !GATA3
+STAT6, IL4R & !SOCS1 & !IFNg
+IL21R, IL21
+IL6, RORgt
+Jak1, IFNgR & !SOCS1

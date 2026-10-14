@@ -1,0 +1,303 @@
+targets, factors
+TBK1, External_Activator
+IL1R1, External_Activator
+APAF1gene, TP53nucleus
+ILIB_IL1R1_MYD88_IRAK1_IRAK4, ILIB_IL1R1 & IRAK4 & IRAK1 & MYD88
+TNFRSF10B, External_Activator
+RELAp65_NFKB1p50cytoplasm, NFKBIA_RELAp65_NFKB1p50 & (CHUK | IKBKB | MAP3K7 | PRKCZ | RPS6KA5 | TBK1)
+BAX, Mitochondrial_Activator
+BCL2_BAX, BCL2 & BAX
+TNF_BAG4_TNFRSF1A, TNF & BAG4_TNFRSF1A
+EP300, External_Activator
+STAT1gene, IRF1_IRF1nucleus
+PARP, External_Activator
+BCL3_NFKB2p52_NFKB2p52, BCL3 & NFKB2p52_NFKB2p52nucleus
+TLR9_TLR9, TLR9 & Viral_Bacterial_CpG
+IRF3_IRF3cytoplasm, IRF3
+ISGF3cytoplasm, STAT1_STAT2 & IRF9
+LMNA, External_Activator
+TNFSF10_TNFRSF10A, TNFSF10 & TNFRSF10A
+GAS2, External_Activator
+IFNGR1, External_Activator
+IRF1gene, STAT1_STAT1nucleus_p2
+TNF_TNFRSF1B, TNF & TNFRSF1B
+STAT1_STAT1_IRF9cytoplasm, STAT1 & IRF9
+TICAM1, External_Activator
+BIRC4gene, RELAp65_NFBK1p50nucleus
+cLMNA, LMNA & CASP6nucleus
+TOLLIP, External_Activator
+TNFSF10gene, IRF1_IRF1nucleus | IRF5_IRF5nucleus
+STAT1_STAT1_IRF9nucleus, STAT1_STAT1_IRF9cytoplasm
+FASLGgene, IRF1_IRF1nucleus | TP53nucleus
+TLR1_TLR2_TIRAP_MYD88_IRAK2_IRAK1_IRAK4_TRAF6, TLR1_TLR2_TIRAP_MYD88_IRAK2_IRAK1_IRAK4 & TRAF6
+IRF5_IRF7nucleus, IRF5_IRF7cytoplasm
+Apoptosis, Cell_Shrinkage | DNA_Fragmentation | Inactivation_of_Protein_Synthesis | Inactive_DNA_Repair
+HLA_Bgene, IRF8
+RELAp65_NFBK1p50nucleus, RELAp65_NFKB1p50cytoplasm
+TLR3, External_Activator
+IRAK1, External_Activator
+BID, External_Activator
+IRF7_IRF7cytoplasm, IRF7
+BCL2A1gene, RELAp65_NFBK1p50nucleus
+TNFSF13B_TNFRSF17_TRAF5, TNFSF13B_TNFRSF17 & TRAF5
+PSMB9gene, IRF1_IRF1nucleus | IRF2
+IFNGR2, External_Activator
+CXCL10gene, (CBP | ISGF3nucleus) & (IRF3_IRF3nucleus | IRF3_IRF7nucleus | ISGF3nucleus)
+IRF5, TLR7_MYD88_TRAF6_IRF5 | TLR9_MYD88_TRAF6_IRF5 | Virus
+TLR5, External_Activator
+PDCD8_HSPA1A, PDCD8cytoplasm & HSPA1A
+Cell_Shrinkage, cGAS2 | cLMNA
+CHUK_CHUK, CHUK & MAP3K14
+JAK2, External_Activator
+CBP, EP300 & CREBBP
+CKII, IRF1_IRF1_Activator
+DIABLOcytoplasm, DIABLOmitochondria & (BAK1 | BAX | tBID)
+IRF5_IRF5nucleus, IRF5_IRF5cytoplasm
+IRF7, IKBKE_TBK1
+CCL5gene, IRF1_IRF1nucleus
+MYD88, External_Activator
+BAG4, External_Activator | TNF_BAG4_TNFRSF1A
+CYBBgene, IRF8 & SPI1
+ILIB_IL1R1_MYD88_IRAK1_IRAK4_TRAF6, ILIB_IL1R1_MYD88_IRAK1_IRAK4 & TRAF6
+EIF2AK2_PRKRA, EIF2AK2cytoplasm & PRKRA
+STAT1, IFNGR
+IFNA_IFNA, IFNA
+BAK1gene, IRF5_IRF5nucleus
+ISGF3nucleus, ISGF3cytoplasm
+TLR4_TICAM1_TICAM2, TLR4 & TICAM2 & TICAM1
+SP100gene, IRF5_IRF5nucleus
+RELA_p65, RELA_NFKB1_Activator
+TNFSF10_TNFSF10B_FADD, TNFSF10_TNFSF10B & FADD
+IPARP, PARP & (CASP3nucleus | CASP7nucleus)
+TLR5_MYD88_IRAK1_IRAK4_TRAF6, TLR5_MYD88_IRAK1_IRAK4 & TRAF6
+IFNB1_IFNB1, IFNB1
+IRF3_IRF7nucleus, IRF3_IRF7cytoplasm
+IRF1cytoplasm, CKII | PKA | PKC
+PTP, External_Activator
+TRAF2gene, RELAp65_NFBK1p50nucleus
+NFKB1_p50, RELA_NFKB1_Activator
+IRAK4, External_Activator
+BIRC3gene, RELAp65_NFBK1p50nucleus
+CASP9, CASP6_Activator
+Inactivation_of_Protein_Synthesis, EIF2S1
+FAF1, External_Activator
+BCL3, External_Activator
+TNF_TNFRSF1A, TNF_BAG4_TNFRSF1A
+CASP1, ProCASP1 & CASP4
+CFLAR, External_Activator
+TLR2_TLR6_TOLLIP_MYD88_IRAK1_IRAK4, TLR2_TLR6 & TOLLIP & IRAK4 & IRAK1 & MYD88
+CHUK, External_Activator
+TRAF6, External_Activator
+TLR2, External_Activator
+TRAF1gene, RELAp65_NFBK1p50nucleus
+TLR3_TICAM1_TICAM2, TLR3_TLR3 & TICAM2 & TICAM1
+TNFRSF1A, External_Activator
+FASgene, RELAp65_NFBK1p50nucleus
+FAS, External_Activator
+TLR1_TLR2, Triacyl_Lipopeptides
+FASLG_FAS, FASLG & FAS
+TLR7, External_Activator
+ProCASP8, External_Activator
+IRF7_IRF7nucleus, IRF7_IRF7cytoplasm
+NFKB2p52_NFKB2p52nucleus, NFKB2p52_NFKB2p52cytoplasm
+CASP3cytoplasm, ProCASP3 & (Apoptosome | CASP4 | CASP8)
+TNF_TNFRSF1A_FADD_TRADD, TNF_TNFRSF1A & TRADD & FADD
+TLR9, External_Activator
+BAD, Mitochondrial_Activator
+BAG4_TNFRSF1A, BAG4 & TNFRSF1A
+CASP4, ProCASP4
+CASP7nucleus, CASP7cytoplasm
+BCL2A1, RELAp65_NFBK1p50nucleus
+TLR3_TICAM1_TICAM2_TBK1, TLR3_TICAM1_TICAM2 & TBK1
+Proteasome, External_Activator
+PDCD8mitochondria, Mitochondrial_Activator
+NFKB2p100_RELB_Ub, NFKB2p100_RELBcytoplasm & Ub
+PTPN2, External_Activator
+IKBKE_TBK1, TLR4_TICAM1_TICAM2 & TBK1 & IKBKE
+CYCScytoplasm, CYCSmytochondria & (BAK1 | BAX | tBID)
+IRF1_IRF1cytoplasm, IRF1cytoplasm
+BIRC4cytoplasm, !DIABLOcytoplasm & !HTRA2cytoplasm
+TLR1_TLR2_TIRAP_MYD88_IRAK2_IRAK1_IRAK4, TLR1_TLR2 & IRAK4 & IRAK1 & IRAK2 & MYD88 & TIRAP
+TLR5_MYD88_IRAK1_IRAK4, TLR5_TLR5 & IRAK4 & IRAK1 & MYD88
+IRF1_IRF1nucleus, IRF1_IRF1cytoplasm
+PRKCZ, External_Activator
+NFKB2p52_RELBcytoplasm, NFKB2p100_RELB_Ub & Proteasome
+RELB, External_Activator
+Diacyl_Lipopeptides, Bacteria
+SOD2gene, RELAp65_NFBK1p50nucleus
+NFKB2p100_NFKB2p100_Ub, NFKB2p100_NFKB2p100cytoplasm & Ub
+RPS6KA5, External_Activator
+IFNAR1, External_Activator
+TLR3_TICAM1_TICAM2_TRAF6, TLR3_TICAM1_TICAM2 & TRAF6
+PDCD8cytoplasm, tBID & PDCD8mitochondria
+ENDOGcytoplasm, tBID & ENDOGmitochondria
+FASLG_FAS_FADD_FAF1_DAXX, FASLG_FAS & FAF1 & FADD & DAXX
+TLR3_TICAM1_TICAM2_RIPK1, TLR3_TICAM1_TICAM2 & RIPK1
+NFKB2p52_RELBnucleus, NFKB2p52_RELBcytoplasm
+TNFRSF17, External_Activator
+LPS, Bacteria
+ENDOGnucleus, ENDOGcytoplasm
+DNA_Fragmentation, Fragmented_DNAnucleus | IDFFA
+HSPA1A, External_Activator
+Flagellin, Bacteria
+CXCL9gene, STAT1_STAT1nucleus_p2
+TLR9_MYD88_TRAF6, TLR9_MYD88_IRAK1_IRAK4_TRAF6
+NFKB2p100, External_Activator
+TLR3_TLR3, dsRNA & TLR3
+ProCASP3, CASP3_Activator
+IRF3_IRF3nucleus, IRF3_IRF3cytoplasm
+IRAK2, External_Activator
+Inactive_DNA_Repair, IPARP
+TAP1gene, IRF1_IRF1nucleus | IRF2
+ProCASP7, CASP7_Activator
+EIF2AK2cytoplasm, dsRNA
+ILIB_IL1R1, ILIB & IL1R1
+BIRC2, External_Activator
+STAT1_STAT1cytoplasm, STAT1 & PRKCD
+STAT1_STAT2, STAT1 & STAT2
+TRAF5, External_Activator
+IRF3, IKBKE_TBK1 | TLR3_TICAM1_TICAM2_TBK1
+IDFFA, DFFA & CASP3nucleus
+TLR6, External_Activator
+IFR5gene, STAT1_STAT1_IRF9nucleus | TP53nucleus
+HIST2H4gene, IRF1_IRF1nucleus | IRF2
+IL12Bgene, IRF1_IRF1nucleus
+TNF_TNFRSF1B_TRAF2, TNF_TNFRSF1B & TRAF2cytoplasm
+CD40, External_Activator
+IFNAR2, External_Activator
+PRKCD, External_Activator
+TYK2, External_Activator
+ENDOGmitochondria, Mitochondrial_Activator
+PKC, IRF1_IRF1_Activator
+TLR9_MYD88_IRAK1_IRAK4_TRAF6, TLR9_MYD88_IRAK1_IRAK4 & TRAF6
+cGAS2, GAS2 & CASP3nucleus
+IER3gene, RELAp65_NFBK1p50nucleus
+FASLG_FAS_FADD_FAF1_DAXX_CFLAR, FASLG_FAS_FADD_FAF1_DAXX & CFLAR
+CREBBP, External_Activator
+PLSCR1gene, IRF5_IRF5nucleus
+CD40_CD40LG, CD40 & CD40LG
+TLR2_TLR6_TOLLIP_MYD88_IRAK1_IRAK4_TRAF6, TLR2_TLR6_TOLLIP_MYD88_IRAK1_IRAK4 & TRAF6
+CXCL11gene, IRF5_IRF5nucleus
+TLR7_MYD88_TRAF6_IRF5, TLR7_TLR7 & TRAF6 & MYD88 & !IRF5
+TLR2_TLR6, TLR2 & Diacyl_Lipopeptides & TLR6
+BCL2L1_BAD, BCL2L1mitochondria & BAD
+NFKB2p100_RELBcytoplasm, NFKB2p100 & CHUK_CHUK & RELB
+TRADD, External_Activator
+ssRNA, Virus
+TNF_TNFRSF1A_FADD_TRADD_TRAF2_RIPK1, TNF_TNFRSF1A_FADD_TRADD & TRAF2cytoplasm & RIPK1
+TLR5_TLR5, TLR5 & Flagellin
+TP53nucleus, TP53cytoplasm
+Ub, External_Activator
+IKBKG_CHUK_IKBKB, (MAP3K7IP1_MAP3K7IP2_MAP3K7 | TLR3_TICAM1_TICAM2_RIPK1_RIPK3) & IKBKB & CHUK & IKBKG
+MAP3K7IP2, External_Activator
+DAXX, External_Activator
+dsRNA, Virus
+BCL2, Mitochondrial_Activator
+CYCSmytochondria, Mitochondrial_Activator
+JAK1, External_Activator
+TRAF3, External_Activator
+IFNAR, (IFNA | IFNB1) & IFNAR2 & JAK1 & TYK2 & IFNAR1
+TNF_IKBKG_Complex, TNF_TNFRSF1A_FADD_TRADD_TRAF2_RIPK1 & IKBKB & CHUK & IKBKG
+CASP6cytoplasm, ProCASP6 & CASP9
+CASP10, ProCASP10 & TNF_TNFRSF1A_FADD_TRADD
+STAT2, IFNAR
+MAP3K7IP1, External_Activator
+IRF2gene, IRF1_IRF1nucleus
+PRKRA, External_Activator
+SOCS1, External_Activator
+IFIT2gene, (CBP | ISGF3nucleus) & (IRF3_IRF3nucleus | IRF3_IRF7nucleus | ISGF3nucleus)
+BBC3gene, TP53nucleus
+OAS1gene, IRF1_IRF1nucleus | IRF5_IRF5nucleus | IRF8 | ISGF3nucleus
+IKBKE, External_Activator
+CIITAgene, IRF1_IRF1nucleus | IRF2
+MDM2gene, TP53nucleus
+NFKB2p100_NFKB2p100cytoplasm, NFKB2p100 & IKBKG_CHUK_IKBKB
+RIPK3, External_Activator
+Fragmented_DNAnucleus, DNA & (ENDOGnucleus | PDCD8nucleus)
+CASP3gene, CASP3cytoplasm | IRF5_IRF5nucleus
+CFLARgene, RELAp65_NFBK1p50nucleus
+IL1Bgene, IRF8 & SPI1
+TNFSF10_TNFSF10B, TNFSF10 & TNFRSF10B
+SPI1, External_Activator
+IRF5_IRF7cytoplasm, IRF5
+MAP3K7IP1_MAP3K7IP2_MAP3K7, (ILIB_IL1R1_MYD88_IRAK1_IRAK4_TRAF6 | TLR1_TLR2_TIRAP_MYD88_IRAK2_IRAK1_IRAK4_TRAF6 | TLR2_TLR6_TOLLIP_MYD88_IRAK1_IRAK4_TRAF6 | TLR3_TICAM1_TICAM2_TRAF6 | TLR5_MYD88_IRAK1_IRAK4_TRAF6 | TLR7_MYD88_IRAK1_IRAK4_TRAF6 | TLR9_MYD88_IRAK1_IRAK4_TRAF6) & MAP3K7 & MAP3K7IP2 & MAP3K7IP1
+RIPK1, External_Activator
+RIPK1gene, IRF5_IRF5nucleus
+IRF3_IRF5nucleus, IRF3_IRF5cytoplasm
+Fragmented_DNAcytoplasm, DNA_Fragmentation
+EIF2AK2gene, IRF1_IRF1nucleus | ISGF3nucleus
+HTRA2mitochondria, Mitochondrial_Activator
+DFFA, External_Activator
+BAK1, Mitochondrial_Activator
+ProCASP10, External_Activator
+CASP7cytoplasm, ProCASP7 & (Apoptosome | CASP10 | CASP8)
+IKBKB, External_Activator
+IKBKG, External_Activator
+CASP2, ProCASP2 & Fragmented_DNAcytoplasm
+GBP1gene, IRF1_IRF1nucleus | IRF2
+TNFRSF1B, External_Activator
+IRF3_IRF7cytoplasm, IRF3 & IRF7
+MAP3K14, CD40_CD40LG_TRAF3 | TNFSF13B_TNFRSF17_TRAF5 | TNF_TNFRSF1B_TRAF2
+FADD, External_Activator
+Triacyl_Lipopeptides, Bacteria
+Apoptosome, APAF1_CYCS & CASP9
+IFIT1gene, IRF5_IRF5nucleus
+tBID, BID & (CASP2 | CASP8)
+DNA, External_Activator
+IRF2, IRF2_Activator
+ProCASP4, External_Activator
+IFNGR, IFNG & IFNGR2 & IFNGR1 & JAK2
+TLR3_TICAM1_TICAM2_RIPK1_RIPK3, TLR3_TICAM1_TICAM2_RIPK1 & RIPK3
+CD40_CD40LG_TRAF3, CD40_CD40LG & TRAF3
+TP53cytoplasm, EIF2AK2_PRKRA
+ICAM1gene, STAT1_STAT1nucleus_p2
+NFKB2p52_NFKB2p52cytoplasm, NFKB2p100_NFKB2p100_Ub & Proteasome
+TLR9_MYD88_TRAF6_IRF5, TLR9_TLR9 & TRAF6 & MYD88 & !IRF5
+PDCD8nucleus, PDCD8cytoplasm
+G1P2gene, (CBP | IRF1_IRF1nucleus | IRF2 | ISGF3nucleus) & (CBP | IRF8 | ISGF3nucleus) & (CBP | ISGF3nucleus | SPI1) & (CBP | IRF4 | ISGF3nucleus) & (IRF1_IRF1nucleus | IRF2 | IRF3_IRF3nucleus | IRF3_IRF7nucleus | ISGF3nucleus) & (IRF3_IRF3nucleus | IRF3_IRF7nucleus | IRF8 | ISGF3nucleus) & (IRF3_IRF3nucleus | IRF3_IRF7nucleus | ISGF3nucleus | SPI1) & (IRF3_IRF3nucleus | IRF3_IRF7nucleus | IRF4 | ISGF3nucleus)
+TNFSF13B_TNFRSF17, TNFSF13B & TNFRSF17
+ATF2, External_Activator
+Viral_Bacterial_CpG, Bacteria | Virus
+CASP3nucleus, CASP3cytoplasm
+TLR7_MYD88_IRAK1_IRAK4_TRAF6, TLR7_MYD88_IRAK1_IRAK4 & TRAF6
+IRF4, External_Activator
+ProCASP6, CASP6_Activator
+TLR9_MYD88_IRAK1_IRAK4, TLR9_TLR9 & IRAK4 & IRAK1 & MYD88
+TNFRSF10Bgene, TP53nucleus
+BCL2L1gene, RELAp65_NFBK1p50nucleus
+HTRA2cytoplasm, tBID & HTRA2mitochondria
+EIF2S1, EIF2AK2gene
+PKA, IRF1_IRF1_Activator
+TNFSF10_TNFRSF10A_FADD, TNFSF10_TNFRSF10A & FADD
+TLR7_MYD88_IRAK1_IRAK4, TLR7_TLR7 & IRAK4 & IRAK1 & MYD88
+G1P3gene, IRF8
+CASP8, ProCASP8 & (FASLG_FAS_FADD_FAF1_DAXX | FASLG_FAS_FADD_FAF1_DAXX_CFLAR | TNFSF10_TNFRSF10A_FADD | TNFSF10_TNFSF10B_FADD)
+TRAF2cytoplasm, External_Activator
+STAT1_STAT1nucleus_p2, STAT1_STAT1nucleus_p1
+STAT1_STAT1nucleus_p1, STAT1_STAT1cytoplasm
+NFKBIA, NFKBIA_RELAp65_NFKB1p50 | RELA_NFKB1_Activator
+IRF9, External_Activator
+IRF8, IRF1_IRF1nucleus | IRF2
+TLR7_TLR7, TLR7 & ssRNA
+APAF1_CYCS, APAF1 & CYCScytoplasm
+PMAIPgene, IRF5_IRF5nucleus
+ProCASP2, External_Activator
+TICAM2, External_Activator
+SOCS3, External_Activator
+IFNAgene, IRF1_IRF1nucleus | IRF3_IRF3nucleus | IRF3_IRF5nucleus | IRF3_IRF7nucleus | IRF5_IRF5nucleus | IRF7_IRF7nucleus | ISGF3nucleus | STAT1_STAT1_IRF9nucleus
+TLR4, LPS
+TIRAP, External_Activator
+IRF5_IRF5cytoplasm, IRF5
+ProCASP1, External_Activator
+IRF3_IRF5cytoplasm, IRF5
+DIABLOmitochondria, Mitochondrial_Activator
+CASP6nucleus, CASP6cytoplasm
+NOS2Agene, External_Activator
+PRKRAgene, IRF5_IRF5nucleus
+TNFRSF10A, External_Activator
+APAF1, External_Activator
+IL15gene, IRF1_IRF1nucleus
+IFNB1gene, IRF1_IRF1nucleus | IRF3_IRF3nucleus | IRF5_IRF5nucleus | ISGF3nucleus | STAT1_STAT1nucleus_p2
+BCL2L1mitochondria, Mitochondrial_Activator
+MAP3K7, External_Activator
+NFKBIA_RELAp65_NFKB1p50, (IKBKG_CHUK_IKBKB | TNF_IKBKG_Complex) & NFKB1_p50 & RELA_p65 & NFKBIA

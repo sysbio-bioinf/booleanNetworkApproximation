@@ -1,0 +1,63 @@
+targets, factors
+FLIP, pNFKB
+Apo, Cl_PARP
+cJun, JNK
+Prot, !Bort
+MEK1, RAF
+XIAP, (pNFKB | pSTAT3) & !p53 & !Smac
+CYCE, MYC
+DNAdam, Cas3 | STRESS
+BCL2, (pNFKB | pSTAT3) & !p53 & !BAD
+p27, p53 & !AKT & !MYC & !CDK4
+CYCD, AKT | ERK | MYC
+IKK, (AKT | RIP) & (AKT | NIK)
+pSTAT3, JAK2 & JAK1 & STAT3
+CDK4, CYCD & !p27 & !p21
+Bclxl, (pNFKB | pSTAT3) & !p53 & !BAD & !BAX
+JAK1, gp130 & IL6
+BAD, !AKT
+CDK2, CYCE & !p21
+MYC, ERK | MEKK | pSTAT3
+ERK, MAPK
+PIP3, PIP3 & !PTEN
+MITO, BAX
+MEKK2, RAC
+JAK2, IL6 & gp130 & !SHP1
+PI3K, IL6 & gp130
+JNK, MKK4 & !Prot
+Cas3, (Cas8 | Cas9) & !XIAP
+Cytc, MITO
+pRB, CDK6 & CDK4
+Fas, FasL | p53
+gp130, !Cas3
+MKK4, MEKK2
+STRESS, DNAdam | !Prot
+IL6, pNFKB
+RAC, STRESS
+MDM, (AKT | p53) & !ATM
+pNFKB, X | pIKB | pSTAT3
+TRAF3, !CIAP
+AKT, PIP3
+CIAP, TNFAR
+Smac, MITO
+MAPK, MEK1
+pIKB, IKK
+Cas8, Fas & FasL & !FLIP
+GROWTH, pRB
+STAT3, !Cas3
+NIK, !TRAF3
+p21, p53 & !MYC & !AKT & !CDK4 & !MDM
+RAS, (IL6 | SHP1) & (SHP1 | gp130)
+ATM, Cas3 | DNAdam
+p53, (DNAPK | JNK) & (!MDM | !Prot)
+BID, (Cas8 | Fas | STRESS) & !BCL2 & !Bclxl
+RIP, (Bort | TNFAR) & (Bort | TNFA)
+BAX, (BID | p53) & !Bclxl & !BCL2
+FasL, Fas | cJun
+RAF, RAS
+Cl_PARP, Cas3
+CDK6, CYCD
+MEKK, MEK1
+PTEN, p53
+DNAPK, ATM
+Cas9, Cytc & !XIAP & !AKT

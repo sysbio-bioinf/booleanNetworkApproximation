@@ -1,0 +1,9 @@
+targets, factors
+lac_mRNA, lac_operon
+lactose_breakdown, lac_enzymes & !betaGal_LOF_mutation
+lac_repressor, !allolactose
+allolactose, lactose
+CAP, cAMP
+lac_operon, CAP & !lac_repressor
+cAMP, !glucose & !lactose_breakdown
+lac_enzymes, lac_mRNA

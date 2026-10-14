@@ -1,0 +1,17 @@
+targets, factors
+ATM, Wip1 | cyclinG | E2F1
+p53, ATM | Mdm2 | MdmX
+Mdm2, AKT | p14ARF | ATM | cyclinE | cyclinG | MdmX | p53 | Rb | Wip1
+MdmX, ATM | AKT | p14ARF | Mdm2 | Wip1
+Wip1, p53
+cyclinG, p53
+PTEN, p53
+p21, AKT | Mdm2 | p53
+AKT, PTEN
+cyclinE, E2F1 | p21
+Rb, ATM | cyclinE | caspase | Mdm2
+E2F1, p14ARF | ATM | Mdm2 | Rb
+p14ARF, E2F1 | p53 | Wip1
+Bcl_2, AKT | caspase | p53
+Bax, Bcl_2 | p53
+caspase, AKT | Bax | Bcl_2 | E2F1 | p21

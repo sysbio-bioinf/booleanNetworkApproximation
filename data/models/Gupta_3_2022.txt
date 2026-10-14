@@ -1,0 +1,32 @@
+targets, factors
+DNA_damage, DNA_damage
+ATM, DNA_damage & (!HDAC1 | !Wip1 | E2F1)
+miR_34a, (ATM  | p53) & !lnc_XIST
+miR_16, (ATM | p53) & !HDAC1 & !c_Myc & !lnc_XIST
+miR_449a, DNA_damage & !lnc_XIST
+lnc_XIST, YY1 & (!miR_34a | !miR_449a | !miR_16)
+HDAC1, !DNA_damage | !(miR_449a & (miR_34a | Sirt1))
+c_Myc, (E2F1 | C_Met | !miR_34a | !miR_449a) & !RB & !p21
+YY1, c_Myc & (!miR_34a | !RB)
+C_Met, !miR_34a & !miR_449a & c_Myc
+p53, (ATM | !Sirt1) & !Mdm2 & !YY1 & !C_Met
+Mdm2, (!Wip1 | p53 | YY1) & !ATM
+p53_A, !Sirt1 & !p53_K &  (p53 | !p53_INP1)
+p53_K, !p53_A & (!Sirt1 | !Wip1) & p53
+Sirt1, E2F1 | (!HDAC1 & !(miR_34a | miR_449a))
+p53_INP1, p53_A | p53_K
+Wip1, p53_A & !miR_16
+p21, p53_A | ((!HDAC1 | !c_Myc | !BMI1 | !YY1 | !lnc_XIST) & !Caspase3)
+Cdc25A, !ATM & !miR_34a & !miR_449a & !miR_16
+CDK46_CycD, Cdc25A & !miR_34a & !miR_449a & !p21 & !miR_16
+CDK2_CycE, Cdc25A & E2F1 & !miR_34a & !miR_449a & !p21 & !miR_16
+RB, !CDK46_CycD & !CDK2_CycE
+PUMA, p53_K
+BCL2, !PUMA & !miR_34a & !miR_16 & !miR_449a
+BAX, !BCL2 & p53_K 
+E2F1, (!RB & ((Cdc25A & ATM) | !Sirt1 | !miR_34a | !miR_449a)) | c_Myc
+BMI1, !miR_16 & (E2F1 | c_Myc)
+Caspase3, !(BCL2 & p21) & BAX
+Proliferation, CDK2_CycE
+Senescence, p21 & !CDK2_CycE
+Apoptosis, Caspase3

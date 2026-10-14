@@ -1,0 +1,55 @@
+targets, factors
+FasT, NFKB & !Apoptosis
+sFas, FasT & !Apoptosis
+IL2, (NFAT | NFKB | STAT3) & !Apoptosis & !TBET
+NFKB, (FLIP | PI3K | TPL2) & (IAP | PI3K | TPL2) & (PI3K | TPL2 | TRADD) & !Apoptosis
+TPL2, (PI3K | TAX) & (TAX | TNF) & !Apoptosis
+A20, NFKB & !Apoptosis
+GPCR, S1P & !Apoptosis
+IFNGT, (NFAT | STAT3 | TBET) & !Apoptosis
+GZMB, (CREB | TBET) & (IFNG | TBET) & !Apoptosis
+TCR, Stimuli & !CTLA4 & !Apoptosis
+IL2RBT, ERK & TBET & !Apoptosis
+TRADD, TNF & !IAP & !Apoptosis & !A20
+PI3K, (PDGFR | RAS) & !Apoptosis
+FYN, (IL2RB | TCR) & !Apoptosis
+IL2RA, IL2 & IL2RAT & !IL2RA & !Apoptosis
+GRB2, (IL2RB | ZAP70) & !Apoptosis
+BID, (Caspase | GZMB) & !BclxL & !MCL1 & !Apoptosis
+Caspase, (DISC | GZMB | TRADD) & (BID | DISC) & (DISC | !IAP) & !Apoptosis
+ZAP70, LCK & !FYN & !Apoptosis
+CTLA4, TCR & !Apoptosis
+LCK, (CD45 | IL2RB | TCR) & (CD45 | !ZAP70) & !Apoptosis
+SOCS, JAK & !Apoptosis & !IL2 & !IL15
+STAT3, JAK & !Apoptosis
+Apoptosis, Apoptosis | Caspase
+IL2RB, IL2RBT & (IL15 | IL2) & !Apoptosis
+Fas, FasT & FasL & !sFas & !Apoptosis
+Cytoskeleton_signaling, FYN & !Apoptosis
+FLIP, (CREB | NFKB) & (IFNG | NFKB) & !DISC & !Apoptosis
+JAK, (IFNG | IL2RA | IL2RB | RANTES) & !Apoptosis & !CD45 & !SOCS
+IAP, NFKB & !Apoptosis & !BID
+FasL, (ERK | NFAT | NFKB | STAT3) & !Apoptosis
+S1P, SPHK1 & !Apoptosis & !Ceramide
+SPHK1, PDGFR & !Apoptosis
+ERK, MEK & PI3K & !Apoptosis
+Ceramide, Fas & !S1P & !Apoptosis
+MCL1, IL2RB & PI3K & NFKB & STAT3 & !Apoptosis
+P2, (IFNG | P2) & !Stimuli2 & !Apoptosis
+RANTES, NFKB & !Apoptosis
+NFAT, PI3K & !Apoptosis
+GAP, (PDGFR | RAS) & (GAP | RAS) & !Apoptosis & !IL2 & !IL15
+SMAD, GPCR & !Apoptosis
+IFNG, (IL15 | IL2 | Stimuli) & IFNGT & !P2 & !Apoptosis & !SMAD
+TNF, NFKB & !Apoptosis
+CREB, ERK & IFN & !Apoptosis
+P27, STAT3 & !Apoptosis
+Proliferation, STAT3 & !P27 & !Apoptosis
+TBET, (JAK | TBET) & !Apoptosis
+MEK, RAS & !Apoptosis
+RAS, (GRB2 | PLCG1) & !Apoptosis & !GAP
+PLCG1, (GRB2 | PDGFR) & !Apoptosis
+PDGFR, (PDGF | S1P) & !Apoptosis
+BclxL, (NFKB | STAT3) & !BID & !Apoptosis & !GZMB & !DISC
+IL2RAT, IL2 & (NFKB | STAT3) & !Apoptosis
+DISC, FasT & (Ceramide | Fas) & (Ceramide | !FLIP | IL2) & !Apoptosis

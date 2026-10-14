@@ -1,0 +1,24 @@
+targets, factors
+dma1, sid4 & CK1
+plo1, (cdk_H | sid4) & (!dma1 | !sid4) & (!cdk_L | sid4)
+pom1, pak1
+sid2, cdc7
+Rga4, !pom1
+fin1, cdk_H
+SIP, cdk_H & (!cdk_0 | !ppc89)
+byr4_cdc16, byr4 & cdc16
+byr4, cdk_L & (!cdk_H | !plo1) & !cdc42
+cdc11, cdc16 | cdc7 | sid4
+cdc7, spg1 & cdc11
+sid4, ppc89
+flp1, (cdk_0 | sid2_mob1) & !cdk_H
+scd1, ras1
+spg1, (cdc11 | etd1) & !byr4_cdc16
+gef1, orb6
+cdc16, !fin1
+cdc42, (gef1 | scd1) & !Rga4
+pak1, cdc42
+orb6, nak1 | pak1
+pmo25, cdc14_sid1 | cdc7
+nak1, (pmo25 | sid2_mob1) & (cdk_H | pmo25)
+cdc14_sid1, cdc7

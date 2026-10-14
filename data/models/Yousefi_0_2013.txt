@@ -1,0 +1,11 @@
+targets, factors
+WNT5A, (!MMP3 | S100P) & (PHOC | S100P) & (MMP3 | PHOC) & (!MMP3 | !PHOC)
+pirin, (!MMP3 | !WNT5A) & !S100P & (MMP3 | WNT5A)
+S100P, MART1
+RET1, (!WNT5A | !pirin) & RET1
+MMP3, RET1 | !synuclein
+PHOC, (MART1 | !RET1) & (!RET1 | STC2) & (!MART1 | RET1) & (!MART1 | STC2)
+MART1, MART1
+HADHB, (!MMP3 | WNT5A) & (WNT5A | !synuclein)
+synuclein, (MART1 | RET1 | !WNT5A) & (MART1 | STC2 | !WNT5A) & (MART1 | RET1 | !STC2)
+STC2, !S100P

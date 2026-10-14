@@ -1,0 +1,14 @@
+targets, factors
+AG, !EMF1 & (!AP1 | !AP2 | !TFL1 | WUS) & (AG | !AP1 | !AP2 | WUS) & (!AP1 | !AP2 | SEP | WUS) & (!AP2 | LFY) & (LFY | !TFL1)
+AP1, !AG & (FT | LFY | !TFL1) & (!AP3 | FT | !PI | !TFL1) & (!AP3 | LFY | !PI | !TFL1)
+AP2, !TFL1
+AP3, (LFY | PI) & (LFY | SEP) & (AP3 | LFY) & (AG | AP1 | LFY) & (PI | UFO) & (SEP | UFO) & (AP3 | UFO) & (AG | AP1 | UFO)
+EMF1, !LFY
+FT, !EMF1
+FUL, !AP1 & !TFL1
+LFY, !EMF1 | !TFL1
+PI, (LFY | PI) & (LFY | SEP) & (AP3 | LFY) & (AG | AP1 | LFY) & (AG | AP3)
+SEP, LFY
+TFL1, !AP1 & EMF1 & !LFY
+WUS, WUS & (!AG | !SEP)
+UFO, UFO

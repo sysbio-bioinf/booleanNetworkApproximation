@@ -1,0 +1,13 @@
+targets, factors
+TGFB, (FOXP3 | TGFB | TGFBe) & (!IL21 | TGFBe)
+IL4, (GATA3 | IL4e) & (IL2 | IL4 | IL4e) & (IL4e | !TBET) & !IL21 & !IFNG
+IL2, (IL2 | IL2e) & (!FOXP3 | IL2e) & !IL21 & !IL10 & !IFNG
+FOXP3, IL2 & (FOXP3 | TGFB) & !RORGT & !IL21
+IL9, IL4 & (IL10 | TGFB) & (IL2 | TGFB) & !IFNG & !IL21
+RORGT, IL21 & TGFB & !TBET & !BCL6 & !GATA3 & !FOXP3
+IL10, (IL10 | IL10e) & (GATA3 | IFNG | IL10e | IL21 | TGFB)
+BCL6, IL21 & !IL2 & !TGFB & !TBET
+TBET, (IFNG | TBET) & !IL21 & !IL4 & !BCL6 & !IL9 & !GATA3
+IL21, (BCL6 | IL21 | IL21e | RORGT) & !IFNG & !IL9 & !IL2 & !IL10 & !IL4
+GATA3, (GATA3 | IL4) & (GATA3 | IL2) & !IL21 & !TBET & !BCL6 & !TGFB & !IFNG
+IFNG, (IFNG | IFNGe | TBET) & !IL9 & !IL4 & (!BCL6 | IFNGe) & !IL10 & (IFNGe | !TGFB) & (!GATA3 | IFNGe) & !IL21

@@ -1,0 +1,26 @@
+targets, factors
+Th2I, Th2II
+TEL, EL | EL2
+DCII, DCI
+EL, IS & !EL2
+IL5, EL2 | Th2I
+IL4I, IL4II
+IL12II, DCII & T0 & !IL4II
+IgE, (IL13 | IL4II) & BC
+IFNgI, DCI | Th1I
+Th1II, DCII & IL12II & T0
+NE, (IFNgI | PIC) & (AD | IFNgI) & !IL4I & !IL10I
+T0, DCII
+Th1I, Th1II
+EC, AD | IS
+IL10I, Th2I
+BC, BC | T0
+PIC, EC & !IL10I & !IgA
+IgG, BC
+DCI, PIC
+IL4II, (DCII | EL2 | Th2II) & (EL2 | T0 | Th2II) & (EL2 | !IL12II)
+AD, (AD | IS) & (!IgG | !NE)
+IgA, BC & IS
+IL13, (EL | EL2 | Th2I) & (EL2 | IS | Th2I)
+Th2II, DCII & T0 & !IL12II
+EL2, (IL13 | IgE) & IL5

@@ -1,0 +1,12 @@
+targets, factors
+ERK1_2, ERK1_2 | MEK1_2
+AKT, AKT | ERBB3 | PDK1 | mTOR | p70S6K
+ERBB1, (EGF | ERBB1 | PLCg) & !pertuzumab & !erlotinib
+mTOR, AKT | mTOR
+ERBB3, (ERBB3 | ERK1_2 | HRG) & !pertuzumab & !erlotinib
+PDK1, ERBB1 | ERBB2 | ERBB3 | PDK1
+PLCg, ERBB1 | ERBB2 | ERBB3 | PLCg
+ERBB2, (ERBB1 | ERBB2 | PDK1) & !trastuzumab & !pertuzumab & !erlotinib
+MEK1_2, ERBB1 | ERBB2 | ERBB3 | MEK1_2 | PDK1
+p70S6K, AKT | ERK1_2 | erlotinib | mTOR | p70S6K
+PKCa, PKCa | PLCg | trastuzumab

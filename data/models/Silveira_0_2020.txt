@@ -1,0 +1,24 @@
+targets, factors
+Nutlin_3a, Nutlin_3a
+E2F1_Induction, E2F1_Induction
+ATM, Nutlin_3a
+ATR, Nutlin_3a
+p53, ATM | ATR | !Mdm2
+p53_A, p53 & !p53_K
+p53_K, p53 & !p53_A
+Mdm2, (p53 | !RB) & !ATM & !ATR & !miR_25_2 & !Nutlin_3a
+p21, p53_A
+RB, !CDKCycD & !CDKCycE & !Mdm2
+miR_25_1, E2F1_P & !E2F1_K
+miR_25_2, E2F1_K
+p57Kip2, ATM & !miR_25_1 & !miR_25_2
+E2F1_P, ((!RB & !p53) | E2F1_Induction) & !E2F1_K
+E2F1_K, ((!RB & !p53 & (ATM | ATR)) | E2F1_Induction) & !E2F1_P
+Cdc25A, !ATR & !ATM
+CDKCycD, Cdc25A & !p21 & !p57Kip2
+CDKCycE, Cdc25A & E2F1_P & !p21 & !p57Kip2
+Caspase_8, E2F1_K
+PUMA, p53_K
+Proliferation, CDKCycE
+G1/S_Arrest, (p21 | p57Kip2) & !CDKCycE
+Apoptosis, Caspase_8 | PUMA

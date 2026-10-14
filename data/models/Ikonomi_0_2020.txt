@@ -1,0 +1,37 @@
+targets, factors
+External_quiescence, External_quiescence
+External_cycling, External_cycling
+PI3K, RAS
+TSC1_2, !AKT1
+mTORC1, !TSC1_2
+FOXO3, External_quiescence & !AKT1
+ATM, FOXO3
+Mitochondria, mTORC1
+Damage, Mitochondria | !ATM | !FOXO3 | !BMI1 | !TP53
+Autophagy, FOXO3 & Damage & !mTORC1
+RAS, External_cycling
+ETS, RAS&!MEF
+MEF, RAS
+GSK3B, !AKT1
+CTNNB1, !GSK3B
+cMYC, CTNNB1 & !GSK3B
+BMI1, cMYC | (FOXO3 & ATM)
+MDM2, (TP53 | MEF) & !p19ARF & !ATM
+TP53, !MDM2
+p57KIP, External_quiescence | FOXO3
+CDKN1A, (TP53 | FOXO3 | External_quiescence | GFI1) & !cMYC
+CDKN1B, FOXO3
+GFI1, TP53
+RB, !CCND & !CCNE
+E2F, !RB&!GFI1
+CCND, !CDKN2A & !p57KIP & cMYC
+CCNE, !p57KIP & ((!CDKN1A & !CDKN1B) | CCND) & E2F
+Proliferation, E2F & CCNE
+AKT1, PI3K
+CDKN2A, (ETS | Damage) & !BMI1
+p19ARF, (E2F | Damage) & !BMI1
+Pro_apoptotic_proteins, Damage & TP53 & !AKT1
+Anti_apoptotic_proteins, (RAS | External_quiescence) & !GSK3B
+CYCS, Pro_apoptotic_proteins & !Anti_apoptotic_proteins
+Apoptosis, CYCS & !AKT1
+Senescence, (CDKN2A & Damage) | (TP53 & Damage & CDKN1A)

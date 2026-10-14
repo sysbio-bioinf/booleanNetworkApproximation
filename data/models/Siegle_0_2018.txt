@@ -1,0 +1,24 @@
+targets, factors
+Wnt, Wnt
+axin, ERK | !Wnt
+GSK3b, !Wnt & !ERK & !Akt
+DC, axin & GSK3b
+bcatenin, !DC
+TCF, bcatenin & (!FoxO | !JNK)
+FoxO, !Akt & bcatenin
+Rho, (PI3K | Wnt | mTORC2) & !Rac & !PKC
+Rac, (PI3K | Wnt | mTORC2) & !Rho
+MEKK1, Rac | Rho
+JNK, MEKK1 | Rac
+PKC, Rho | Wnt | mTORC2
+IGF, IGF
+IRS, IGF & (!JNK | !S6K)
+PI3K, (IRS | Ras) & !Rho
+Akt, PI3K | mTORC2
+TSC2, (!Akt | GSK3b) & (!ERK | GSK3b)
+mTORC1, !TSC2
+S6K, GSK3b | mTORC1
+Ras, IGF | Wnt
+Raf, (PKC | Ras) & !Akt
+ERK, Raf
+mTORC2, !S6K & !GSK3b & (PI3K | TSC2)

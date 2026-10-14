@@ -1,0 +1,10 @@
+targets, factors
+C, !Ge
+MS, Ara_plus & C
+Ara_plus, Ara_ & (A | Am)
+L, Ara_ & !Ara_plus
+T, MT
+A, Ae & T
+E, MS
+Am, (Ae | Aem) & (Ae | T)
+MT, Ara_plus & C

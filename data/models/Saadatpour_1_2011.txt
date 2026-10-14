@@ -1,0 +1,19 @@
+targets, factors
+Caspase, (BID | DISC) & (DISC | !IAP) & !Apoptosis
+Apoptosis, Apoptosis | Caspase
+sFas, S1P & !Apoptosis
+MCL1, !Apoptosis & !DISC
+Ceramide, Fas & !Apoptosis & !S1P
+IFNG, !Apoptosis & !P2 & !SMAD
+P2, (IFNG | P2) & !Apoptosis
+IAP, !Apoptosis & !BID
+GPCR, S1P & !Apoptosis
+SMAD, GPCR & !Apoptosis
+DISC, (Ceramide | Fas) & (Ceramide | !FLIP) & !Apoptosis
+BID, !Apoptosis & !MCL1
+CTLA4, TCR & !Apoptosis
+CREB, IFNG & !Apoptosis
+Fas, !Apoptosis & !sFas
+S1P, !Apoptosis & !Ceramide
+FLIP, !Apoptosis & !DISC
+TCR, !Apoptosis & !CTLA4

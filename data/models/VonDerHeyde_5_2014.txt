@@ -1,0 +1,22 @@
+targets, factors
+p38, AKT | p38
+cJUN, cJUN & !GSKa_b
+BAX, BAX
+TSC2, (RB | TSC2) & !ERK1_2 & !AKT & !GSKa_b
+ERK1_2, ERBB1 | ERK1_2 | cRAF
+RB, (RB | p53) & !CyclinB1
+RPS6, RPS6 | p70S6K
+PRAS, (PRAS | cJUN) & !AKT
+p53, CyclinB1 | RB | p38 | p53
+cRAF, (ERBB1 | ERBB2 | cRAF) & !ERK1_2
+AKT, (AKT | CyclinB1 | ERBB1 | ERBB2 | ERBB3) & !PTEN
+FOXO1_3a, FOXO1_3a & !AKT
+CyclinB1, CyclinB1 & !p53
+CyclinD1, AKT | CyclinD1 | ERK1_2 | cJUN | p70S6K
+ERBB3, (ERBB3 | RPS6 | stimulus) & !erlotinib & !pertuzumab
+p70S6K, (ERK1_2 | p70S6K) & !TSC2 & !PRAS
+ERBB1, (ERBB1 | ERBB3 | cJUN | stimulus) & !pertuzumab & !erlotinib
+GSKa_b, GSKa_b | p53
+ERBB2, (ERBB2 | stimulus) & !trastuzumab & !pertuzumab & !erlotinib
+Nfkb, Nfkb
+PTEN, (PTEN | cRAF) & !GSKa_b

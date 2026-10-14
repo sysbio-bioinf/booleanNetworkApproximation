@@ -1,0 +1,42 @@
+targets, factors
+CD4, (CD4 | Notch1 | ThPOK) & (Notch1 | !Runx3 | ThPOK)
+Prf1, Eomes
+IL2R, IL2
+STAT1, IFNBR | IL27R | JAK1
+CD8, (CD8 | Notch1 | Runx3) & !TCR & !ThPOK
+STAT6, IL4R
+IL4R, IL4 & !SOCS
+IFNgR, IFNg
+IFNBR, IFNB
+Foxp3, (Foxp3 | SMAD2) & !GATA3 & !Tbet & !RORgt & !STAT3
+IL10, GATA3
+Eomes, (IL27R | Tbet) & Runx3
+Tbet, (STAT1 | Tbet) & !Foxp3 & !RORgt & !GATA3
+Gzmb, Eomes
+SMAD2, TGFBR
+IL18R, IL18 & !STAT6
+JAK1, IFNgR
+STAT5, (IL2R | IL7R) & !SOCS
+IFNg, (Eomes | IRAK | STAT4 | Tbet) & !STAT3
+IL7R, IL7 & !TCR
+IL4, GATA3 & !STAT1
+RORgt, (RORgt | SMAD2) & (SMAD2 | !Tbet) & (!GATA3 | SMAD2) & (!Foxp3 | SMAD2) & (RORgt | STAT3) & (STAT3 | !Tbet) & (!GATA3 | STAT3) & (!Foxp3 | STAT3)
+IL6R, IL6
+JAK3, IL6R
+STAT4, IL12R & !GATA3
+IL12R, IL12 & !STAT6
+IL6, RORgt
+STAT3, IL10R | IL23R | JAK3
+IL27R, IL27
+Runx3, (CD8 | Runx3 | STAT5) & (CD8 | STAT5 | !ThPOK) & (!CD4 | STAT5)
+TGFB, Foxp3
+NFAT, TCR
+ThPOK, (CD4 | Foxp3 | GATA3 | RORgt | TCR | Tbet | ThPOK) & (!CD8 | Foxp3 | GATA3 | RORgt | TCR | Tbet | ThPOK) & (CD4 | Foxp3 | GATA3 | RORgt | !Runx3 | TCR | ThPOK) & (!CD8 | Foxp3 | GATA3 | RORgt | !Runx3 | TCR | ThPOK)
+IRAK, IL18R
+IL17, RORgt
+Notch1, Dll1
+SOCS, STAT1 | Tbet
+IL23R, IL23
+GATA3, (GATA3 | STAT6) & !Tbet & !RORgt & !Foxp3
+IL10R, IL10
+TGFBR, TGFB

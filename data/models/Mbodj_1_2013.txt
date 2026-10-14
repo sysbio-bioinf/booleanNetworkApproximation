@@ -1,0 +1,11 @@
+targets, factors
+Rl, Dsor1 & msk
+Ras, Sos & !Sty
+Sos, Drk
+Drk, Pvr
+Aop, !Rl
+Pnt, Rl
+Pvr, Pvf1 | Pvf2 | Pvf3
+Raf, Ras & CNK & Src42 & Ksr
+Dsor1, Raf
+Targets, Pnt & !Aop

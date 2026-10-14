@@ -1,0 +1,15 @@
+targets, factors
+Drk, Stumps & Csw
+Btl, Bnl
+Aop, !Rl
+Rl, Dsor1 & Msk
+Raf, Ras & Cnk & Src42 & Ksr
+Ras, Sos
+Gap, PLCg
+PLCg, Drk
+Targets, Pnt & !Aop
+Sos, Drk
+Htl, Pyr | Ths
+Stumps, Btl | Htl
+Pnt, Rl
+Dsor1, Raf

@@ -1,0 +1,34 @@
+targets, factors
+TrI, TrII
+TTSSII, TTSSI
+Bb, Bb & !PH
+IL10I, (MPI | Th2I | TrI) & (MPI | TTSSI | TrI)
+MPI, (IFNgI | PIC) & Bb
+Th1I, Th1II
+AgAb, (IgA | IgG) & Bb
+BC, BC | T0
+Oag, Bb
+C, (Bb | IgG) & (AgAb | Bb) & (IgG | !Oag) & (AgAb | !Oag)
+DCI, (IFNgI | PIC) & Bb
+Th1II, DCII & T0 & IL12II
+IL12II, DCII & T0 & !IL4II
+NE, PIC
+AP, (AgAb | IgG) & (AgAb | C) & MPI & Th1I & Bb
+IgG, BC | IgG
+IFNgI, (DCI | MPI | Th1I) & (DCI | !IL10I | MPI) & !IL4I
+Th2II, DCII & T0 & !IL12II
+Th2I, Th2II
+IL4I, IL4II
+TTSSI, Bb & !IgG & !IgA
+T0, DCII
+PIC, (AP | DP | EC) & !IL10I
+TrII, DCII & T0
+IL10II, IL10I
+PH, AP & Bb
+DCII, DCI
+EC, Bb
+IgA, (BC | IgA) & Bb
+IFNgII, IFNgI
+DP, NE & TTSSI
+IL12I, DCII & T0 & !IL4II
+IL4II, (DCII | Th2II) & (T0 | Th2II) & !IFNgII & !IL12II

@@ -1,0 +1,52 @@
+targets, factors
+DNAD, DNAD
+Oncogene, IL6 | IL8
+Hypoxia, Hypoxia
+ATM, DNAD
+CHK2, ATM
+ATR, DNAD
+CHK1, ATR
+p53, (ATM | CHK1 | CHK2) & !MDM2
+HIF1, Hypoxia & !p53
+p21, HIF1 | p53
+CDK2, E2F & !p21
+RB, !pRB & !CDK4 & !CDK2
+pRB, CDK2 | CDK4
+E2F, (E2F | pRB) & !RB
+MDM2, p53 & !ATM
+p16INK4, DNAD | Oncogene
+CDK4, !p16INK4 & !p21
+NEMO, DNAD
+IKK, Akt | NEMO | NIK
+IkB, (IkB | NFkB) & (!IKK | !NEMO)
+NFkB, IKK & !IkB
+IL1, NFkB
+IL1R, IL1
+MyD88, IL1R
+IRAK, IL1R | IRAK | MyD88
+TRAF6, IRAK
+TAB, IRAK | TRAF6
+TAK1, TAB | TRAF6
+MEKK, TRAF6
+MKK, MEKK | TAK1
+JNK, MKK & !MKP1
+p38, MKK & !MKP1
+cJun, (CEBPbeta | ERK1_2 | JNK | p38) & cFos
+cFos, CEBPbeta | Elk1 | JNK | STAT3 | p38
+AP1, cJun & cFos
+MKP1, AP1
+IL8, AP1 | CEBPbeta | NFkB
+NIK, TAK1
+IL6, CEBPbeta | ERK1_2 | NFkB
+IL6R, IL6
+GP130, IL6
+PI3K, JAK
+JAK, IL6R & !SOCS3
+Akt, PI3K
+mTOR, Akt
+SOCS3, STAT3
+MEK1_2, GP130 & IL6
+ERK1_2, MEK1_2 & IL6
+Elk1, ERK1_2
+CEBPbeta, Elk1
+STAT3, (JAK | cFos | mTOR) & (JAK | cJun | mTOR)

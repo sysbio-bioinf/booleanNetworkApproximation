@@ -1,0 +1,21 @@
+targets, factors
+BRX, AuxREs | IAA
+NGA1, BRX
+ARFi, AUXIAA | !BIN2
+IAABiosynthesis, !ARFi
+ARFa, !AUXIAA
+AUXIAA, AuxREs | !SCFTir1
+AuxREs, ARFa | !ARFi
+IAA, IAABiosynthesis | !PIN | StimAux
+PIN, AuxREs
+SCFTir1, IAA
+Elongation, AuxREs | BRREs
+BR, BRBiosynthesis | StimBR
+BRI1BAK1, BR
+BIN2, !BRI1BAK1
+BES1BZR2, !BIN2
+BZR1, !BIN2
+BRREs, BES1BZR2 | BZR1
+BRBiosynthesis, BRX | !BZR1
+StimAux, StimAux
+StimBR, StimBR

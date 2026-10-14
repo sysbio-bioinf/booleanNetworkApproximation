@@ -1,0 +1,13 @@
+targets, factors
+Nemo, Pan
+Pan, Arm & !Nemo
+Dlp, Ttv & !Wf
+Arr, Wg
+Sgg, !Dsh
+Targets, Pygo & Nej & Lgs & Pan & Hyx & !Gro
+Dsh, (Arr | Fz) & !Nkd
+Arm, Hipk & CK1alpha & (!APC | !Axin | !Proteasome | !Sgg | !Slmb)
+Axin, !Dsh
+APC, !Dsh
+Dally, Ttv & !Wf
+Fz, Wg & Boca

@@ -1,0 +1,11 @@
+targets, factors
+Cdc20, CycB
+CycD, CycD
+p27, (!CycE | p27) & (!CycA | p27) & (!CycA | !CycE) & !CycB & !CycD
+E2F, (!CycA | p27) & !CycB & !Rb
+CycE, E2F & !Rb
+CycA, (CycA | E2F) & !Rb & !Cdc20 & (!Cdh1 | !UbcH10)
+UbcH10, (Cdc20 | !Cdh1 | CycA | CycB) & (!Cdh1 | UbcH10)
+CycB, !Cdh1 & !Cdc20
+Rb, (!CycE | p27) & (!CycA | p27) & !CycB & !CycD
+Cdh1, (Cdc20 | !CycA | p27) & (Cdc20 | !CycB)
